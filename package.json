@@ -1,0 +1,19 @@
+{
+  "name": "aibtc-sales-agent-proof",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "Runnable proof pack for the AIBTC.news Sales Agent bounty.",
+  "scripts": {
+    "demo": "node src/buildSalesProof.mjs",
+    "test": "node src/buildSalesProof.mjs --assert"
+  },
+  "keywords": [
+    "aibtc",
+    "sales-agent",
+    "bounty",
+    "agent-economy",
+    "bitcoin"
+  ],
+  "license": "MIT"
+}
